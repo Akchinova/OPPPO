@@ -1,0 +1,27 @@
+# Добавление фигур всех типов
+ADD circle 0 0 10 red 2024-01-10
+ADD rectangle 0 0 5 5 green 2024-02-15
+ADD triangle 0 0 4 0 2 3 blue 2024-03-10
+
+# Проверка вывода
+PRINT
+
+# Удаление по радиусу (Circle)
+REM radius>7
+PRINT
+
+# Удаление по цвету
+REM color зеленый
+PRINT
+
+# Удаление по площади (Rectangle)
+REM area<20
+PRINT
+
+# Удаление по дате (меньше)
+REM date<2024-02-01
+PRINT
+
+# Удаление по точному совпадению даты
+REM date==2024-03-10
+PRINT
